@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Paradise Nuts</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .contact-container {
+      max-width: 800px;
+      margin: 0 auto;
+      background: var(--color-white);
+      padding: 3rem;
+      border-radius: 1rem;
+      box-shadow: var(--shadow-lg);
+      border: 1px solid var(--color-gray-100);
+      position: relative;
+      overflow: hidden;
+    }
+    .security-badge {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      background-color: var(--color-gray-100);
+      color: var(--color-brown);
+      padding: 0.75rem;
+      border-radius: 0.5rem;
+      margin-bottom: 2rem;
+      font-weight: 600;
+      font-size: 0.875rem;
+      border: 1px solid var(--color-gray-300);
+    }
+    .security-badge svg {
+      width: 20px;
+      height: 20px;
+      color: var(--color-green);
+    }
+    .form-group {
+      margin-bottom: 1.5rem;
+    }
+    .form-group label {
+      display: block;
+      margin-bottom: 0.5rem;
+      font-weight: 500;
+      color: var(--color-dark);
+    }
+    .form-group input, .form-group textarea {
+      width: 100%;
+      padding: 0.75rem 1rem;
+      border: 1px solid var(--color-gray-300);
+      border-radius: 0.5rem;
+      font-family: inherit;
+      font-size: 1rem;
+      outline: none;
+      transition: border-color 0.3s;
+      resize: vertical;
+    }
+    .form-group input:focus, .form-group textarea:focus {
+      border-color: var(--color-gold);
+    }
+    .success-msg {
+      display: none;
+      text-align: center;
+      padding: 2rem;
+      color: var(--color-green);
+      background-color: #f0fdf4;
+      border: 1px solid #bbf7d0;
+      border-radius: 0.5rem;
+      margin-top: 1.5rem;
+    }
+    .contact-info {
+      text-align: center;
+      margin-top: 3rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--color-gray-100);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">Paradise<span>Nuts</span></a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="catalog.html">Shop</a>
+        <a href="catalog.html?category=Nuts">Nuts</a>
+        <a href="catalog.html?category=Dried Fruits">Dried Fruits</a>
+        <a href="contact.html">Contact</a>
+        <a href="cart.html" style="display: flex; align-items: center;">
+          <div class="cart-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+            <span class="cart-count" style="display: none;">0</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main style="padding-top: 100px; padding-bottom: 4rem;">
+    <div class="container">
+      
+      <div class="contact-container">
+        <h1 class="text-center mb-4" style="font-size: 2.5rem; color: var(--color-dark);">Get in Touch</h1>
+        
+        <div class="security-badge">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+          <span>Confidentiality Level: 10/10 | 256-bit End-to-End Encrypted</span>
+        </div>
+
+        <form id="contactForm">
+          <div class="grid grid-cols-1 md:grid-cols-2">
+            <div class="form-group">
+              <label for="firstName">First Name</label>
+              <input type="text" id="firstName" required placeholder="John">
+            </div>
+            <div class="form-group">
+              <label for="lastName">Last Name</label>
+              <input type="text" id="lastName" required placeholder="Doe">
+            </div>
+          </div>
+          
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" required placeholder="john@example.com">
+          </div>
+
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" required placeholder="How can we help you?">
+          </div>
+
+          <div class="form-group">
+            <label for="message">Secure Message</label>
+            <textarea id="message" rows="5" required placeholder="Write your message here..."></textarea>
+          </div>
+
+          <button type="submit" class="btn-primary" style="width: 100%; font-size: 1.125rem;">
+            <svg style="margin-right: 0.5rem; width: 18px; height: 18px;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+            Send Secure Message
+          </button>
+        </form>
+
+        <div id="successMsg" class="success-msg">
+          <h3 style="margin-bottom: 0.5rem; color: var(--color-green);">Message Sent Securely!</h3>
+          <p style="color: var(--color-gray-700);">Thank you for contacting Paradise Nuts. Your message has been encrypted and sent to our dummy server. We will get back to you shortly.</p>
+        </div>
+
+        <div class="contact-info">
+          <h3 style="margin-bottom: 1rem; color: var(--color-brown);">Our Headquarters</h3>
+          <p style="color: var(--color-gray-700); font-size: 1.125rem;">Sector 11 GT Road Panipat, Haryana</p>
+          <p style="color: var(--color-gray-500); margin-top: 0.5rem;">+91-98765-43210 | info@paradisenuts.com</p>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="grid grid-cols-1 md:grid-cols-4">
+        <div>
+          <h3>Paradise Nuts</h3>
+          <p>Pure Bliss in Every Bite. We source the finest, premium dry fruits and nuts globally.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul style="display: flex; flex-direction: column; gap: 0.5rem;">
+            <li><a href="catalog.html">Shop All</a></li>
+            <li><a href="catalog.html?category=Nuts">Premium Nuts</a></li>
+            <li><a href="catalog.html?category=Dried Fruits">Dried Fruits</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Customer Care</h4>
+          <ul style="display: flex; flex-direction: column; gap: 0.5rem;">
+            <li><a href="#">Shipping Policy</a></li>
+            <li><a href="#">Returns & Refunds</a></li>
+            <li><a href="#">FAQs</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact Us</h4>
+          <p class="mb-2">Sector 11 GT Road Panipat, Haryana</p>
+          <p class="mb-2">+91-98765-43210</p>
+          <p>info@paradisenuts.com</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 Paradise Nuts. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const form = document.getElementById('contactForm');
+      const successMsg = document.getElementById('successMsg');
+
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        
+        // Dummy server simulation
+        const btn = form.querySelector('button');
+        const originalText = btn.innerHTML;
+        
+        btn.innerHTML = 'Encrypting & Sending...';
+        btn.disabled = true;
+
+        setTimeout(() => {
+          form.style.display = 'none';
+          successMsg.style.display = 'block';
+        }, 1500);
+      });
+    });
+  </script>
+</body>
+</html>
